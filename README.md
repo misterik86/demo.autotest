@@ -3,11 +3,11 @@
 UI-автотесты на **CodeceptJS + TypeScript + Playwright**.
 
 ## 📁 Структура
-├── pages/ # Page Objects (логика страниц)
-├── locators/ # Селекторы (CSS/XPath) — отдельно от логики
-├── tests/ # Тесты по модулям
-│ ├── auction/ # тесты аукциона
-│ ├── auth/ # тесты авторизации
+├── pages/ # Page Objects (логика страниц)<br>
+├── locators/ # Селекторы (CSS/XPath) — отдельно от логики<br>
+├── tests/ # Тесты по модулям<br>
+│ ├── auction/ # тесты аукциона<br>
+│ ├── auth/ # тесты авторизации<br>
 │ └── profile/ # тесты ЛК
 
 text
@@ -53,4 +53,5 @@ include: {
   loginPage: './pages/LoginPage.ts',
   lkPages: './pages/LKPage.ts'
 }
+
 
